@@ -133,7 +133,7 @@
             <text class="fw-label" x="240" y="90">ATTRACT</text>
           </a>
 
-          <a href="#p-calltocrm" class="fw-link" data-stage="engage" aria-label="Engage: show Engage projects">
+          <a href="#p-revops" class="fw-link" data-stage="engage" aria-label="Engage: show Engage projects">
             <circle class="fw-seg" cx="240" cy="240" r="150"
                     stroke-dasharray="304.16 638.32" stroke-dashoffset="-5"
                     transform="rotate(-30 240 240)"></circle>
@@ -350,9 +350,75 @@
         </div>
       </article>
 
-      <article class="project reveal" id="p-calltocrm" data-stage="engage">
+      <article class="project reveal" id="p-revops" data-stage="engage">
         <div class="project-text">
           <p class="project-meta"><span>04</span><span class="stage-chip">Engage stage</span></p>
+          <h3>RevOps Copilot</h3>
+          <div class="project-links">
+            <a class="project-link project-link-video" href="https://drive.google.com/file/d/1AHUtZrvK4OWA_88wyiJTqsF375FaaUX7/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Watch the RevOps Copilot walkthrough video (opens in a new tab)">
+              <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg>Watch walkthrough</a>
+            <a class="project-link" href="https://github.com/chirayu-betkekar01/revops-copilot" target="_blank" rel="noopener noreferrer" aria-label="View the RevOps Copilot code on GitHub (opens in a new tab)">
+              <img src="assets/icon-github.svg" alt="" aria-hidden="true">GitHub</a>
+          </div>
+          <div class="tags">
+            <span class="tag">Amazon Bedrock</span><span class="tag">HubSpot</span><span class="tag">Postgres</span>
+          </div>
+          <div class="pse">
+            <p class="label">Problem</p>
+            <p>Sales leaders ask the same questions every quarter: what will we book, what will commissions cost, and what happens if the comp plan changes? The answers usually come from a weighted pipeline that runs too optimistic and a fragile spreadsheet.</p>
+          </div>
+          <div class="pse">
+            <p class="label">Solution</p>
+            <p>Syncs deals from HubSpot into Postgres and forecasts the quarter as a range from 10,000 simulated quarters, backtested against past ones. A commission engine pays each deal under the plan in force on its close date, and a scenario planner replays a quota or tier change on past won deals. Two AI agents on Amazon Bedrock answer in plain English: one writes guarded, read-only SQL, the other runs comp what-ifs and has every figure it quotes checked against the engine.</p>
+          </div>
+          <div class="pse pse-outcome">
+            <p class="label">Outcome</p>
+            <p>Every forecast and payout traces back to the deals behind it, and the AI only explains numbers that code computed. On synthetic HubSpot data, the forecast range missed past quarters by 15% on average, against 34% for HubSpot's stage weights.</p>
+          </div>
+        </div>
+        <div class="project-flow">
+          <p class="label">How it works</p>
+          <div class="flow">
+            <div class="node">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+              <span class="node-title">HubSpot deals</span>
+              <span class="node-sub">Synced into Postgres every day</span>
+            </div>
+            <svg class="flow-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            <div class="node node-key">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M8 18h2M12 18h4"/></svg>
+              <span class="node-title">Forecast and comp engines</span>
+              <span class="node-sub">Deterministic code, every run stored</span>
+              <span class="node-chips">
+                <span>Forecast range</span><span>Commissions</span><span>Comp scenarios</span>
+              </span>
+            </div>
+            <svg class="flow-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            <div class="node">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9.5 13.5v.01M14.5 13.5v.01"/></svg>
+              <span class="node-title">AI agents on Bedrock</span>
+              <span class="node-sub">Answer from SQL and stored runs, never their own math</span>
+            </div>
+            <svg class="flow-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            <div class="flow-split">
+              <div class="node">
+                <svg class="icon icon-accent" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 20V11M12 20V5M18 20v-6"/></svg>
+                <span class="node-title">Forecast as a range</span>
+                <span class="node-sub">Commit, most likely and best case</span>
+              </div>
+              <div class="node">
+                <svg class="icon icon-accent" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>
+                <span class="node-title">Auditable payouts</span>
+                <span class="node-sub">Every dollar traces to a deal and a tier</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal" id="p-calltocrm" data-stage="engage">
+        <div class="project-text">
+          <p class="project-meta"><span>05</span><span class="stage-chip">Engage stage</span></p>
           <h3>Call-to-CRM Agent Pipeline</h3>
           <div class="project-links">
             <a class="project-link project-link-video" href="https://drive.google.com/file/d/1LnM_1xb4E-TdySxOHEy3QspwrKayqj1M/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Watch the Call-to-CRM Agent Pipeline walkthrough video (opens in a new tab)">
@@ -424,7 +490,7 @@
 
       <article class="project reveal" id="p-casecraft" data-stage="engage">
         <div class="project-text">
-          <p class="project-meta"><span>05</span><span class="stage-chip">Engage stage</span></p>
+          <p class="project-meta"><span>06</span><span class="stage-chip">Engage stage</span></p>
           <h3>CaseCraft</h3>
           <div class="project-links">
             <a class="project-link project-link-video" href="https://case-craft-six.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open the CaseCraft live demo (opens in a new tab)">
@@ -491,7 +557,7 @@
 
       <article class="project reveal" id="p-rfp" data-stage="engage">
         <div class="project-text">
-          <p class="project-meta"><span>06</span><span class="stage-chip">Engage stage</span></p>
+          <p class="project-meta"><span>07</span><span class="stage-chip">Engage stage</span></p>
           <h3>RFP Bid Qualification</h3>
           <div class="project-links">
             <a class="project-link project-link-video" href="https://rfp-bid-qualification.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open the RFP Bid Qualification live demo (opens in a new tab)">
@@ -557,7 +623,7 @@
 
       <article class="project reveal" id="p-meddic" data-stage="engage">
         <div class="project-text">
-          <p class="project-meta"><span>07</span><span class="stage-chip">Engage stage</span></p>
+          <p class="project-meta"><span>08</span><span class="stage-chip">Engage stage</span></p>
           <h3>MEDDIC Dashboard from Sales Call Transcripts</h3>
           <div class="project-links">
             <a class="project-link project-link-video" href="https://drive.google.com/file/d/1yymJQFpajdgqF2F32QFcTpcXSzRJDn3z/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Watch the MEDDIC Dashboard walkthrough video (opens in a new tab)">
@@ -615,72 +681,6 @@
                 <svg class="icon icon-accent" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 20V11M12 20V5M18 20v-6"/></svg>
                 <span class="node-title">Manager view</span>
                 <span class="node-sub">Qualification quality against deal closure</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <article class="project reveal" id="p-revops" data-stage="engage">
-        <div class="project-text">
-          <p class="project-meta"><span>08</span><span class="stage-chip">Engage stage</span></p>
-          <h3>RevOps Copilot</h3>
-          <div class="project-links">
-            <a class="project-link project-link-video" href="https://drive.google.com/file/d/1AHUtZrvK4OWA_88wyiJTqsF375FaaUX7/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Watch the RevOps Copilot walkthrough video (opens in a new tab)">
-              <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg>Watch walkthrough</a>
-            <a class="project-link" href="https://github.com/chirayu-betkekar01/revops-copilot" target="_blank" rel="noopener noreferrer" aria-label="View the RevOps Copilot code on GitHub (opens in a new tab)">
-              <img src="assets/icon-github.svg" alt="" aria-hidden="true">GitHub</a>
-          </div>
-          <div class="tags">
-            <span class="tag">Amazon Bedrock</span><span class="tag">HubSpot</span><span class="tag">Postgres</span>
-          </div>
-          <div class="pse">
-            <p class="label">Problem</p>
-            <p>Sales leaders ask the same questions every quarter: what will we book, what will commissions cost, and what happens if the comp plan changes? The answers usually come from a weighted pipeline that runs too optimistic and a fragile spreadsheet.</p>
-          </div>
-          <div class="pse">
-            <p class="label">Solution</p>
-            <p>Syncs deals from HubSpot into Postgres and forecasts the quarter as a range from 10,000 simulated quarters, backtested against past ones. A commission engine pays each deal under the plan in force on its close date, and a scenario planner replays a quota or tier change on past won deals. Two AI agents on Amazon Bedrock answer in plain English: one writes guarded, read-only SQL, the other runs comp what-ifs and has every figure it quotes checked against the engine.</p>
-          </div>
-          <div class="pse pse-outcome">
-            <p class="label">Outcome</p>
-            <p>Every forecast and payout traces back to the deals behind it, and the AI only explains numbers that code computed. On synthetic HubSpot data, the forecast range missed past quarters by 15% on average, against 34% for HubSpot's stage weights.</p>
-          </div>
-        </div>
-        <div class="project-flow">
-          <p class="label">How it works</p>
-          <div class="flow">
-            <div class="node">
-              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
-              <span class="node-title">HubSpot deals</span>
-              <span class="node-sub">Synced into Postgres every day</span>
-            </div>
-            <svg class="flow-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
-            <div class="node node-key">
-              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M8 18h2M12 18h4"/></svg>
-              <span class="node-title">Forecast and comp engines</span>
-              <span class="node-sub">Deterministic code, every run stored</span>
-              <span class="node-chips">
-                <span>Forecast range</span><span>Commissions</span><span>Comp scenarios</span>
-              </span>
-            </div>
-            <svg class="flow-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
-            <div class="node">
-              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9.5 13.5v.01M14.5 13.5v.01"/></svg>
-              <span class="node-title">AI agents on Bedrock</span>
-              <span class="node-sub">Answer from SQL and stored runs, never their own math</span>
-            </div>
-            <svg class="flow-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
-            <div class="flow-split">
-              <div class="node">
-                <svg class="icon icon-accent" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 20V11M12 20V5M18 20v-6"/></svg>
-                <span class="node-title">Forecast as a range</span>
-                <span class="node-sub">Commit, most likely and best case</span>
-              </div>
-              <div class="node">
-                <svg class="icon icon-accent" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>
-                <span class="node-title">Auditable payouts</span>
-                <span class="node-sub">Every dollar traces to a deal and a tier</span>
               </div>
             </div>
           </div>

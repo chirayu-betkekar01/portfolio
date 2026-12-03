@@ -234,7 +234,7 @@ the segments points to it). `main.js` only reads it, so adding a project to a st
 | Stage | Projects (`data-stage`) | Card ids |
 |---|---|---|
 | Attract | Automated Product Briefs & ICP Definitions; SQL-MQL Jury | `#p-icp`, `#p-jury` |
-| Engage | Call-to-CRM Agent Pipeline; CaseCraft; RFP Bid Qualification; MEDDIC Dashboard from Sales Call Transcripts; RevOps Copilot | `#p-calltocrm`, `#p-casecraft`, `#p-rfp`, `#p-meddic`, `#p-revops` |
+| Engage | RevOps Copilot; Call-to-CRM Agent Pipeline; CaseCraft; RFP Bid Qualification; MEDDIC Dashboard from Sales Call Transcripts | `#p-revops`, `#p-calltocrm`, `#p-casecraft`, `#p-rfp`, `#p-meddic` |
 | Delight | PLG GTM Workflow | `#p-plg` |
 
 **Interaction:**
@@ -277,11 +277,12 @@ caption now ends with a one-line hint: "Select a stage to filter the projects be
 
 ### 1. What I've Built (from Notion "Systems and Automations")
 Eight cards, each with Problem / Solution / Outcome + tech tags and a "How it works" flowchart. Order
-on the page: ICP (01, Attract), SQL-MQL Jury (02, Attract), PLG (03, Delight), Call-to-CRM (04, Engage;
-added 2026-11-14), CaseCraft (05, Engage; added 2026-11-07), RFP Bid Qualification (06, Engage; added
-2026-11-10), MEDDIC (07, Engage), RevOps Copilot (08, Engage; added 2026-12-03). **The Engage order was
-set by the user on 2026-11-15:** Call-to-CRM, CaseCraft, RFP, MEDDIC. Keep it. RevOps Copilot was
-appended after MEDDIC so that order stays intact. The list below is numbered by when each card was added, not by page order.
+on the page: ICP (01, Attract), SQL-MQL Jury (02, Attract), PLG (03, Delight), RevOps Copilot (04, Engage;
+added 2026-12-03), Call-to-CRM (05, Engage; added 2026-11-14), CaseCraft (06, Engage; added 2026-11-07),
+RFP Bid Qualification (07, Engage; added 2026-11-10), MEDDIC (08, Engage). **The Engage order is set by
+the user:** RevOps Copilot, Call-to-CRM, CaseCraft, RFP, MEDDIC (the last four on 2026-11-15, RevOps
+Copilot moved to the top on 2026-12-03). Keep it. The Engage flywheel link's no-JS href points at the
+first Engage card, `#p-revops`. The list below is numbered by when each card was added, not by page order.
 The SQL-MQL Jury card was added 2026-11-05 and is described at the end of this list.
 
 1. **Automated Product Briefs & ICP Definitions** — tags: Claude Skills, Flask, Notion
@@ -390,7 +391,7 @@ The SQL-MQL Jury card was added 2026-11-05 and is described at the end of this l
      split into "Labeled buying group" and "Traceable roles". All node labels come from the card's copy.
 
 8. **RevOps Copilot** (`#p-revops`, Engage, added 2026-12-03 at the user's request; the user chose
-   Engage) — tags: Amazon Bedrock, HubSpot, Postgres.
+   Engage and then moved it to the top of Engage as 04) — tags: Amazon Bedrock, HubSpot, Postgres.
    Links: "Watch walkthrough" (Google Drive …/1AHUtZrvK4OWA_88wyiJTqsF375FaaUX7, confirmed public) and
    GitHub `chirayu-betkekar01/revops-copilot` (public; `.env` is gitignored). No live demo: it runs locally
    in Docker. Source: local folder `Desktop\RevOps Copilot`. Copy drafted from its README, `docs/SCOPE.md`
@@ -618,6 +619,8 @@ Four testing gotchas worth remembering:
   checked with an equivalent 46-check Playwright run (all passing) that also lives outside the repo.
 
 ### Closed 2026-12-03
+- RevOps Copilot moved to the top of Engage at the user's request: RevOps Copilot (04), Call-to-CRM (05),
+  CaseCraft (06), RFP (07), MEDDIC (08). The Engage flywheel segment's no-JS href now points to `#p-revops`.
 - RevOps Copilot added as project 08 (Engage, after MEDDIC) with a walkthrough video, GitHub link and a
   flowchart. Engage now has five projects, so the filter bar reads Engage 5 and All projects 8. HTML only,
   so no cache-bust (still `?v=15`). Checked with Playwright: filter counts, Engage and Attract filters,
