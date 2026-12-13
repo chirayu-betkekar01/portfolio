@@ -233,7 +233,7 @@ the segments points to it). `main.js` only reads it, so adding a project to a st
 
 | Stage | Projects (`data-stage`) | Card ids |
 |---|---|---|
-| Attract | Automated Product Briefs & ICP Definitions; SQL-MQL Jury; Signal-Led GTM Strategy | `#p-icp`, `#p-jury`, `#p-fleetwise` |
+| Attract | Automated Product Briefs & ICP Definitions; SQL-MQL Jury; Fleetwise: Signal-Led GTM Strategy | `#p-icp`, `#p-jury`, `#p-fleetwise` |
 | Engage | RevOps Copilot; Call-to-CRM Agent Pipeline; CaseCraft; RFP Bid Qualification; MEDDIC Dashboard from Sales Call Transcripts | `#p-revops`, `#p-calltocrm`, `#p-casecraft`, `#p-rfp`, `#p-meddic` |
 | Delight | PLG GTM Workflow | `#p-plg` |
 
@@ -277,7 +277,7 @@ caption now ends with a one-line hint: "Select a stage to filter the projects be
 
 ### 1. What I've Built (from Notion "Systems and Automations")
 Nine cards, each with Problem / Solution / Outcome + tech tags and a "How it works" flowchart. Order
-on the page: ICP (01, Attract), SQL-MQL Jury (02, Attract), Signal-Led GTM Strategy (03, Attract; added 2026-12-12),
+on the page: ICP (01, Attract), SQL-MQL Jury (02, Attract), Fleetwise: Signal-Led GTM Strategy (03, Attract; added 2026-12-12),
 PLG (04, Delight), RevOps Copilot (05, Engage; added 2026-12-03), Call-to-CRM (06, Engage; added
 2026-11-14), CaseCraft (07, Engage; added 2026-11-07), RFP Bid Qualification (08, Engage; added
 2026-11-10), MEDDIC (09, Engage). **The Engage order is set by
@@ -412,7 +412,7 @@ The SQL-MQL Jury card was added 2026-11-05 and is described at the end of this l
      Commissions, Comp scenarios), then "AI agents on Bedrock", then a split into "Forecast as a range"
      and "Auditable payouts".
 
-9. **Signal-Led GTM Strategy** (`#p-fleetwise`, Attract, added 2026-12-12; title set by the user) — tags:
+9. **Fleetwise: Signal-Led GTM Strategy** (`#p-fleetwise`, Attract, added 2026-12-12; title set by the user, who asked for the client name to lead it) — tags:
    GTM Strategy, FMCSA Data, Apollo. The first card that is a **strategy case study, not a built system**:
    written solo for Sandbox Open Day, a 72-hour challenge for the Sandbox GTME Cohort 1 scholarship (Path A,
    GTM strategy for a fictional fleet maintenance client, "Fleetwise"). Placed in Attract (signal-led outbound
@@ -427,8 +427,8 @@ The SQL-MQL Jury card was added 2026-11-05 and is described at the end of this l
      draft was "too specific"). The idea: make timing the spine of outbound. Map the whole market from free
      public data, watch it weekly for moments that give a buyer a reason to listen, route those accounts to
      sellers that week, open on what changed with a question instead of a pitch, and test timing against a
-     no-signal control group. No counts (2,339 carriers, 167 Tier 1, 9 replies from 2,000), no client name
-     and no real carrier names on the card. The Solution says it was written for a fictional client in a
+     no-signal control group. No counts (2,339 carriers, 167 Tier 1, 9 replies from 2,000) and no real carrier
+     names on the card. The client name appears only in the title. The Solution says it was written for a fictional client in a
      72-hour challenge, so nothing reads as a real result. **No prospect was contacted**; don't add reply or
      meeting results.
    - Flowchart: "Whole market from public data", then "Weekly 'why now' signals" as the key step (chips:
@@ -630,7 +630,7 @@ Four testing gotchas worth remembering:
   | RFP Bid Qualification | none (**Live demo**: rfp-bid-qualification.vercel.app) | `chirayu-betkekar01/rfp-bid-qualification` |
   | Call-to-CRM Agent Pipeline | drive …/1LnM_1xb4E-TdySxOHEy3QspwrKayqj1M | `chirayu-betkekar01/call-to-crm` |
   | RevOps Copilot | drive …/1AHUtZrvK4OWA_88wyiJTqsF375FaaUX7 | `chirayu-betkekar01/revops-copilot` |
-  | Signal-Led GTM Strategy | Loom …/bbd31745e4034c4b84eeee4f6d9d7826 (plus a **View deck** link to Google Slides) | none (strategy case study) |
+  | Fleetwise: Signal-Led GTM Strategy | Loom …/bbd31745e4034c4b84eeee4f6d9d7826 (plus a **View deck** link to Google Slides) | none (strategy case study) |
 
 - ~~ICP card said n8n~~ **Resolved 2026-11-05:** the user confirmed it's Claude Skills with Flask; the
   card's tags, Solution and flowchart were corrected to match the repo (see What I've Built, item 1).
