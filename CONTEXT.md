@@ -233,7 +233,7 @@ the segments points to it). `main.js` only reads it, so adding a project to a st
 
 | Stage | Projects (`data-stage`) | Card ids |
 |---|---|---|
-| Attract | Automated Product Briefs & ICP Definitions; SQL-MQL Jury | `#p-icp`, `#p-jury` |
+| Attract | Automated Product Briefs & ICP Definitions; SQL-MQL Jury; Signal-Led GTM Strategy | `#p-icp`, `#p-jury`, `#p-fleetwise` |
 | Engage | RevOps Copilot; Call-to-CRM Agent Pipeline; CaseCraft; RFP Bid Qualification; MEDDIC Dashboard from Sales Call Transcripts | `#p-revops`, `#p-calltocrm`, `#p-casecraft`, `#p-rfp`, `#p-meddic` |
 | Delight | PLG GTM Workflow | `#p-plg` |
 
@@ -276,10 +276,11 @@ caption now ends with a one-line hint: "Select a stage to filter the projects be
 - Portrait: 220px, **no border**, `object-fit: contain`. See the headshot note under Logos.
 
 ### 1. What I've Built (from Notion "Systems and Automations")
-Eight cards, each with Problem / Solution / Outcome + tech tags and a "How it works" flowchart. Order
-on the page: ICP (01, Attract), SQL-MQL Jury (02, Attract), PLG (03, Delight), RevOps Copilot (04, Engage;
-added 2026-12-03), Call-to-CRM (05, Engage; added 2026-11-14), CaseCraft (06, Engage; added 2026-11-07),
-RFP Bid Qualification (07, Engage; added 2026-11-10), MEDDIC (08, Engage). **The Engage order is set by
+Nine cards, each with Problem / Solution / Outcome + tech tags and a "How it works" flowchart. Order
+on the page: ICP (01, Attract), SQL-MQL Jury (02, Attract), Signal-Led GTM Strategy (03, Attract; added 2026-12-12),
+PLG (04, Delight), RevOps Copilot (05, Engage; added 2026-12-03), Call-to-CRM (06, Engage; added
+2026-11-14), CaseCraft (07, Engage; added 2026-11-07), RFP Bid Qualification (08, Engage; added
+2026-11-10), MEDDIC (09, Engage). **The Engage order is set by
 the user:** RevOps Copilot, Call-to-CRM, CaseCraft, RFP, MEDDIC (the last four on 2026-11-15, RevOps
 Copilot moved to the top on 2026-12-03). Keep it. The Engage flywheel link's no-JS href points at the
 first Engage card, `#p-revops`. The list below is numbered by when each card was added, not by page order.
@@ -391,7 +392,7 @@ The SQL-MQL Jury card was added 2026-11-05 and is described at the end of this l
      split into "Labeled buying group" and "Traceable roles". All node labels come from the card's copy.
 
 8. **RevOps Copilot** (`#p-revops`, Engage, added 2026-12-03 at the user's request; the user chose
-   Engage and then moved it to the top of Engage as 04) — tags: Amazon Bedrock, HubSpot, Postgres.
+   Engage and then moved it to the top of Engage, now numbered 05) — tags: Amazon Bedrock, HubSpot, Postgres.
    Links: "Watch walkthrough" (Google Drive …/1AHUtZrvK4OWA_88wyiJTqsF375FaaUX7, confirmed public) and
    GitHub `chirayu-betkekar01/revops-copilot` (public; `.env` is gitignored). No live demo: it runs locally
    in Docker. Source: local folder `Desktop\RevOps Copilot`. Copy drafted from its README, `docs/SCOPE.md`
@@ -410,6 +411,29 @@ The SQL-MQL Jury card was added 2026-11-05 and is described at the end of this l
    - Flowchart: HubSpot deals, then "Forecast and comp engines" as the key step (chips: Forecast range,
      Commissions, Comp scenarios), then "AI agents on Bedrock", then a split into "Forecast as a range"
      and "Auditable payouts".
+
+9. **Signal-Led GTM Strategy** (`#p-fleetwise`, Attract, added 2026-12-12; title set by the user) — tags:
+   GTM Strategy, FMCSA Data, Apollo. The first card that is a **strategy case study, not a built system**:
+   written solo for Sandbox Open Day, a 72-hour challenge for the Sandbox GTME Cohort 1 scholarship (Path A,
+   GTM strategy for a fictional fleet maintenance client, "Fleetwise"). Placed in Attract (signal-led outbound
+   to new buyers) as the third Attract card. The card id keeps the `p-fleetwise` name.
+   Links: "Watch walkthrough" (Loom …/bbd31745e4034c4b84eeee4f6d9d7826) and "View deck" (Google Slides
+   …/12tTU2YfdWVt9ypvDJ2jpNIeX273KjJ9KnXrNMK9Y0XA), both confirmed public. "View deck" is the plain
+   secondary pill, like GitHub, with an inline line-drawn slide icon (`.link-icon .link-icon-line`, no CSS
+   change). No GitHub repo. Source: `Fleetwise GTM case study.md`, which the user dropped in the repo root
+   (a working file, like the Notion PDF; the site doesn't reference it). It also links outreach templates
+   and a TAM sample sheet, which the card leaves out.
+   - **Copy is deliberately about the crux, not the specifics** (user direction, 2026-12-12: the first
+     draft was "too specific"). The idea: make timing the spine of outbound. Map the whole market from free
+     public data, watch it weekly for moments that give a buyer a reason to listen, route those accounts to
+     sellers that week, open on what changed with a question instead of a pitch, and test timing against a
+     no-signal control group. No counts (2,339 carriers, 167 Tier 1, 9 replies from 2,000), no client name
+     and no real carrier names on the card. The Solution says it was written for a fictional client in a
+     72-hour challenge, so nothing reads as a real result. **No prospect was contacted**; don't add reply or
+     meeting results.
+   - Flowchart: "Whole market from public data", then "Weekly 'why now' signals" as the key step (chips:
+     Failed inspections, Fleet growth, New leader, Aging fleet), then "Weekly routing", then a split into
+     "Signal-first message" and "Timing, measured".
 
 ### 2. What I've Done (from Notion "Work Experience" + "Education")
 Timeline, most recent first. Each role's heading is the **job title only**: the company name that
@@ -606,6 +630,7 @@ Four testing gotchas worth remembering:
   | RFP Bid Qualification | none (**Live demo**: rfp-bid-qualification.vercel.app) | `chirayu-betkekar01/rfp-bid-qualification` |
   | Call-to-CRM Agent Pipeline | drive …/1LnM_1xb4E-TdySxOHEy3QspwrKayqj1M | `chirayu-betkekar01/call-to-crm` |
   | RevOps Copilot | drive …/1AHUtZrvK4OWA_88wyiJTqsF375FaaUX7 | `chirayu-betkekar01/revops-copilot` |
+  | Signal-Led GTM Strategy | Loom …/bbd31745e4034c4b84eeee4f6d9d7826 (plus a **View deck** link to Google Slides) | none (strategy case study) |
 
 - ~~ICP card said n8n~~ **Resolved 2026-11-05:** the user confirmed it's Claude Skills with Flask; the
   card's tags, Solution and flowchart were corrected to match the repo (see What I've Built, item 1).
@@ -617,6 +642,13 @@ Four testing gotchas worth remembering:
 - A **700px+ export of the headshot cutout** (see Headshot: 340px display is under 2x).
 - `verify.py` is referenced throughout this file but is not in the repo. The 2026-11-05 redesign was
   checked with an equivalent 46-check Playwright run (all passing) that also lives outside the repo.
+
+### Closed 2026-12-12
+- Signal-Led GTM Strategy (the Fleetwise case study) added as project 03 (Attract) with Loom walkthrough and deck links and a
+  flowchart. Later cards renumbered: PLG 04, RevOps 05, Call-to-CRM 06, CaseCraft 07, RFP 08, MEDDIC 09.
+  The filter bar reads Attract 3 and All projects 9. HTML only, so no cache-bust (still `?v=15`). Checked
+  with Playwright: order, counts, Attract filter, link targets, zero U+2014, no overflow or page errors at
+  1440 and 390. The user asked to preview before pushing.
 
 ### Closed 2026-12-03
 - RevOps Copilot moved to the top of Engage at the user's request: RevOps Copilot (04), Call-to-CRM (05),
