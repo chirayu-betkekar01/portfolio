@@ -233,7 +233,7 @@ the segments points to it). `main.js` only reads it, so adding a project to a st
 
 | Stage | Projects (`data-stage`) | Card ids |
 |---|---|---|
-| Attract | Automated Product Briefs & ICP Definitions; SQL-MQL Jury; Fleetwise: Signal-Led GTM Strategy | `#p-icp`, `#p-jury`, `#p-fleetwise` |
+| Attract | SQL-MQL Jury; Fleetwise: Signal-Led GTM Strategy; Automated Product Briefs & ICP Definitions | `#p-jury`, `#p-fleetwise`, `#p-icp` |
 | Engage | RevOps Copilot; Call-to-CRM Agent Pipeline; CaseCraft; RFP Bid Qualification; MEDDIC Dashboard from Sales Call Transcripts | `#p-revops`, `#p-calltocrm`, `#p-casecraft`, `#p-rfp`, `#p-meddic` |
 | Delight | PLG GTM Workflow | `#p-plg` |
 
@@ -277,13 +277,14 @@ caption now ends with a one-line hint: "Select a stage to filter the projects be
 
 ### 1. What I've Built (from Notion "Systems and Automations")
 Nine cards, each with Problem / Solution / Outcome + tech tags and a "How it works" flowchart. Order
-on the page: ICP (01, Attract), SQL-MQL Jury (02, Attract), Fleetwise: Signal-Led GTM Strategy (03, Attract; added 2026-12-12),
+on the page: SQL-MQL Jury (01, Attract), Fleetwise: Signal-Led GTM Strategy (02, Attract; added 2026-12-12), ICP (03, Attract),
 PLG (04, Delight), RevOps Copilot (05, Engage; added 2026-12-03), Call-to-CRM (06, Engage; added
 2026-11-14), CaseCraft (07, Engage; added 2026-11-07), RFP Bid Qualification (08, Engage; added
 2026-11-10), MEDDIC (09, Engage). **The Engage order is set by
 the user:** RevOps Copilot, Call-to-CRM, CaseCraft, RFP, MEDDIC (the last four on 2026-11-15, RevOps
 Copilot moved to the top on 2026-12-03). Keep it. The Engage flywheel link's no-JS href points at the
-first Engage card, `#p-revops`. The list below is numbered by when each card was added, not by page order.
+first Engage card, `#p-revops`. **The Attract order was set by the user on 2026-12-12:** SQL-MQL Jury,
+Fleetwise, ICP. Keep it. The Attract flywheel link's no-JS href points at `#p-jury`. The list below is numbered by when each card was added, not by page order.
 The SQL-MQL Jury card was added 2026-11-05 and is described at the end of this list.
 
 1. **Automated Product Briefs & ICP Definitions** — tags: Claude Skills, Flask, Notion
@@ -416,7 +417,7 @@ The SQL-MQL Jury card was added 2026-11-05 and is described at the end of this l
    GTM Strategy, FMCSA Data, Apollo. The first card that is a **strategy case study, not a built system**:
    written solo for Sandbox Open Day, a 72-hour challenge for the Sandbox GTME Cohort 1 scholarship (Path A,
    GTM strategy for a fictional fleet maintenance client, "Fleetwise"). Placed in Attract (signal-led outbound
-   to new buyers) as the third Attract card. The card id keeps the `p-fleetwise` name.
+   to new buyers); the user then set it as the second Attract card (02). The card id keeps the `p-fleetwise` name.
    Links: "Watch walkthrough" (Loom …/bbd31745e4034c4b84eeee4f6d9d7826) and "View deck" (Google Slides
    …/12tTU2YfdWVt9ypvDJ2jpNIeX273KjJ9KnXrNMK9Y0XA), both confirmed public. "View deck" is the plain
    secondary pill, like GitHub, with an inline line-drawn slide icon (`.link-icon .link-icon-line`, no CSS
@@ -644,6 +645,9 @@ Four testing gotchas worth remembering:
   checked with an equivalent 46-check Playwright run (all passing) that also lives outside the repo.
 
 ### Closed 2026-12-12
+- Attract reordered at the user's request: SQL-MQL Jury (01), Fleetwise (02), ICP (03). The Attract
+  flywheel segment's no-JS href now points to `#p-jury`. Delight and Engage numbering unchanged.
+- Card retitled "Fleetwise: Signal-Led GTM Strategy" and its copy made general (see What I've Built, item 9).
 - Signal-Led GTM Strategy (the Fleetwise case study) added as project 03 (Attract) with Loom walkthrough and deck links and a
   flowchart. Later cards renumbered: PLG 04, RevOps 05, Call-to-CRM 06, CaseCraft 07, RFP 08, MEDDIC 09.
   The filter bar reads Attract 3 and All projects 9. HTML only, so no cache-bust (still `?v=15`). Checked

@@ -126,7 +126,7 @@
                belong to a stage is set on the cards themselves (data-stage on each
                article.project below), not here. The href is only the no-JS fallback: a plain
                jump to the stage's first card. -->
-          <a href="#p-icp" class="fw-link" data-stage="attract" aria-label="Attract: show Attract projects">
+          <a href="#p-jury" class="fw-link" data-stage="attract" aria-label="Attract: show Attract projects">
             <circle class="fw-seg" cx="240" cy="240" r="150"
                     stroke-dasharray="304.16 638.32" stroke-dashoffset="-5"
                     transform="rotate(-150 240 240)"></circle>
@@ -172,9 +172,129 @@
         <p class="filter-status" id="filterStatus" aria-live="polite"></p>
       </div>
 
-      <article class="project reveal" id="p-icp" data-stage="attract">
+      <article class="project reveal" id="p-jury" data-stage="attract">
         <div class="project-text">
           <p class="project-meta"><span>01</span><span class="stage-chip">Attract stage</span></p>
+          <h3>SQL-MQL Jury</h3>
+          <div class="tags">
+            <span class="tag">Claude</span><span class="tag">HubSpot</span><span class="tag">Python</span>
+          </div>
+          <div class="pse">
+            <p class="label">Problem</p>
+            <p>Sales and Marketing blame each other for rejected MQLs, and vague notes can't show whether the MQL definition, the rep, or the follow-up is at fault.</p>
+          </div>
+          <div class="pse">
+            <p class="label">Solution</p>
+            <p>Pulls rejected MQLs from HubSpot and has a Claude agent rule on each one: MQL definition, sales inconsistency, process timing, or legitimate. When a note is unclear, it checks the timeline, deal notes, or firmographics before deciding, then writes the report.</p>
+          </div>
+          <div class="pse pse-outcome">
+            <p class="label">Outcome</p>
+            <p>Every rejected lead gets an evidence-backed verdict, plus a short list of fixes aimed at whichever side owns the problem.</p>
+          </div>
+        </div>
+        <div class="project-flow">
+          <p class="label">How it works</p>
+          <div class="flow">
+            <div class="node">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+              <span class="node-title">Rejected MQLs from HubSpot</span>
+              <span class="node-sub">Reason, rep notes, source, and timing for each lead</span>
+            </div>
+            <svg class="flow-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            <div class="node node-key">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M8 21h8M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/></svg>
+              <span class="node-title">Claude rules on every case</span>
+              <span class="node-sub">Checks the timeline, deal notes, or firmographics when a note is unclear</span>
+              <span class="node-chips">
+                <span>MQL definition</span><span>Sales inconsistency</span><span>Process timing</span><span>Legitimate</span>
+              </span>
+            </div>
+            <svg class="flow-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            <div class="flow-split">
+              <div class="node">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></svg>
+                <span class="node-title">Verdict per lead</span>
+                <span class="node-sub">Each one cites the evidence it used</span>
+              </div>
+              <div class="node">
+                <svg class="icon icon-accent" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>
+                <span class="node-title">Fixes by owner</span>
+                <span class="node-sub">Aimed at Marketing or Sales, whichever the data points to</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal" id="p-fleetwise" data-stage="attract">
+        <div class="project-text">
+          <p class="project-meta"><span>02</span><span class="stage-chip">Attract stage</span></p>
+          <h3>Fleetwise: Signal-Led GTM Strategy</h3>
+          <div class="project-links">
+            <a class="project-link project-link-video" href="https://www.loom.com/share/bbd31745e4034c4b84eeee4f6d9d7826" target="_blank" rel="noopener noreferrer" aria-label="Watch the Fleetwise Signal-Led GTM Strategy walkthrough on Loom (opens in a new tab)">
+              <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg>Watch walkthrough</a>
+            <a class="project-link" href="https://docs.google.com/presentation/d/12tTU2YfdWVt9ypvDJ2jpNIeX273KjJ9KnXrNMK9Y0XA/edit?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="View the Fleetwise Signal-Led GTM Strategy deck in Google Slides (opens in a new tab)">
+              <svg class="link-icon link-icon-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18M5 4v11h14V4M12 15v5M8 20h8M9 11l2-2 2 2 3-3"/></svg>View deck</a>
+          </div>
+          <div class="tags">
+            <span class="tag">GTM Strategy</span><span class="tag">FMCSA Data</span><span class="tag">Apollo</span>
+          </div>
+          <div class="pse">
+            <p class="label">Problem</p>
+            <p>A small sales team with no SDRs was emailing a bought list and getting almost no replies. The buyers were out there: they were just being reached at the wrong time, with a message about the product instead of about them.</p>
+          </div>
+          <div class="pse">
+            <p class="label">Solution</p>
+            <p>Make timing the spine of outbound. Map the whole market once from free public data, then watch it every week for the moments that give a buyer a reason to listen, like a spike in failures, fast growth or a new leader. Those accounts go to the sellers that week, and the first message opens on what changed for that buyer and asks a question instead of pitching. Written for a fictional client in a 72-hour GTM challenge.</p>
+          </div>
+          <div class="pse pse-outcome">
+            <p class="label">Outcome</p>
+            <p>Outbound becomes a weekly system instead of a one-off list: sellers reach out only when there's a reason, and every message is about the buyer. Timing is tested from week one by comparing replies from accounts with a signal against accounts without one.</p>
+          </div>
+        </div>
+        <div class="project-flow">
+          <p class="label">How it works</p>
+          <div class="flow">
+            <div class="node">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+              <span class="node-title">Whole market from public data</span>
+              <span class="node-sub">Mapped once, refreshed every month</span>
+            </div>
+            <svg class="flow-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            <div class="node node-key">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>
+              <span class="node-title">Weekly "why now" signals</span>
+              <span class="node-sub">Moments that give a buyer a reason to listen</span>
+              <span class="node-chips">
+                <span>Failed inspections</span><span>Fleet growth</span><span>New leader</span><span>Aging fleet</span>
+              </span>
+            </div>
+            <svg class="flow-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            <div class="node">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2"/><circle cx="18" cy="5" r="2"/><circle cx="12" cy="19" r="2"/><path d="M6 7v2a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V7M12 12v5"/></svg>
+              <span class="node-title">Weekly routing</span>
+              <span class="node-sub">Accounts with a live signal go to the sellers</span>
+            </div>
+            <svg class="flow-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            <div class="flow-split">
+              <div class="node">
+                <svg class="icon icon-accent" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg>
+                <span class="node-title">Signal-first message</span>
+                <span class="node-sub">Opens on what changed, asks a question</span>
+              </div>
+              <div class="node">
+                <svg class="icon icon-accent" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 20V11M12 20V5M18 20v-6"/></svg>
+                <span class="node-title">Timing, measured</span>
+                <span class="node-sub">Signal accounts against a no-signal control group</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal" id="p-icp" data-stage="attract">
+        <div class="project-text">
+          <p class="project-meta"><span>03</span><span class="stage-chip">Attract stage</span></p>
           <h3>Automated Product Briefs &amp; ICP Definitions</h3>
           <div class="project-links">
             <a class="project-link project-link-video" href="https://drive.google.com/file/d/19kLitw8x6sduKSRzboefs_cK5NU4p4Pf/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Watch the Automated Product Briefs and ICP Definitions walkthrough video (opens in a new tab)">
@@ -233,126 +353,6 @@
                 <svg class="icon icon-accent" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
                 <span class="node-title">Hours to minutes</span>
                 <span class="node-sub">Same baseline for every rep</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <article class="project reveal" id="p-jury" data-stage="attract">
-        <div class="project-text">
-          <p class="project-meta"><span>02</span><span class="stage-chip">Attract stage</span></p>
-          <h3>SQL-MQL Jury</h3>
-          <div class="tags">
-            <span class="tag">Claude</span><span class="tag">HubSpot</span><span class="tag">Python</span>
-          </div>
-          <div class="pse">
-            <p class="label">Problem</p>
-            <p>Sales and Marketing blame each other for rejected MQLs, and vague notes can't show whether the MQL definition, the rep, or the follow-up is at fault.</p>
-          </div>
-          <div class="pse">
-            <p class="label">Solution</p>
-            <p>Pulls rejected MQLs from HubSpot and has a Claude agent rule on each one: MQL definition, sales inconsistency, process timing, or legitimate. When a note is unclear, it checks the timeline, deal notes, or firmographics before deciding, then writes the report.</p>
-          </div>
-          <div class="pse pse-outcome">
-            <p class="label">Outcome</p>
-            <p>Every rejected lead gets an evidence-backed verdict, plus a short list of fixes aimed at whichever side owns the problem.</p>
-          </div>
-        </div>
-        <div class="project-flow">
-          <p class="label">How it works</p>
-          <div class="flow">
-            <div class="node">
-              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
-              <span class="node-title">Rejected MQLs from HubSpot</span>
-              <span class="node-sub">Reason, rep notes, source, and timing for each lead</span>
-            </div>
-            <svg class="flow-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
-            <div class="node node-key">
-              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M8 21h8M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/></svg>
-              <span class="node-title">Claude rules on every case</span>
-              <span class="node-sub">Checks the timeline, deal notes, or firmographics when a note is unclear</span>
-              <span class="node-chips">
-                <span>MQL definition</span><span>Sales inconsistency</span><span>Process timing</span><span>Legitimate</span>
-              </span>
-            </div>
-            <svg class="flow-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
-            <div class="flow-split">
-              <div class="node">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></svg>
-                <span class="node-title">Verdict per lead</span>
-                <span class="node-sub">Each one cites the evidence it used</span>
-              </div>
-              <div class="node">
-                <svg class="icon icon-accent" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>
-                <span class="node-title">Fixes by owner</span>
-                <span class="node-sub">Aimed at Marketing or Sales, whichever the data points to</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <article class="project reveal" id="p-fleetwise" data-stage="attract">
-        <div class="project-text">
-          <p class="project-meta"><span>03</span><span class="stage-chip">Attract stage</span></p>
-          <h3>Fleetwise: Signal-Led GTM Strategy</h3>
-          <div class="project-links">
-            <a class="project-link project-link-video" href="https://www.loom.com/share/bbd31745e4034c4b84eeee4f6d9d7826" target="_blank" rel="noopener noreferrer" aria-label="Watch the Fleetwise Signal-Led GTM Strategy walkthrough on Loom (opens in a new tab)">
-              <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg>Watch walkthrough</a>
-            <a class="project-link" href="https://docs.google.com/presentation/d/12tTU2YfdWVt9ypvDJ2jpNIeX273KjJ9KnXrNMK9Y0XA/edit?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="View the Fleetwise Signal-Led GTM Strategy deck in Google Slides (opens in a new tab)">
-              <svg class="link-icon link-icon-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18M5 4v11h14V4M12 15v5M8 20h8M9 11l2-2 2 2 3-3"/></svg>View deck</a>
-          </div>
-          <div class="tags">
-            <span class="tag">GTM Strategy</span><span class="tag">FMCSA Data</span><span class="tag">Apollo</span>
-          </div>
-          <div class="pse">
-            <p class="label">Problem</p>
-            <p>A small sales team with no SDRs was emailing a bought list and getting almost no replies. The buyers were out there: they were just being reached at the wrong time, with a message about the product instead of about them.</p>
-          </div>
-          <div class="pse">
-            <p class="label">Solution</p>
-            <p>Make timing the spine of outbound. Map the whole market once from free public data, then watch it every week for the moments that give a buyer a reason to listen, like a spike in failures, fast growth or a new leader. Those accounts go to the sellers that week, and the first message opens on what changed for that buyer and asks a question instead of pitching. Written for a fictional client in a 72-hour GTM challenge.</p>
-          </div>
-          <div class="pse pse-outcome">
-            <p class="label">Outcome</p>
-            <p>Outbound becomes a weekly system instead of a one-off list: sellers reach out only when there's a reason, and every message is about the buyer. Timing is tested from week one by comparing replies from accounts with a signal against accounts without one.</p>
-          </div>
-        </div>
-        <div class="project-flow">
-          <p class="label">How it works</p>
-          <div class="flow">
-            <div class="node">
-              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
-              <span class="node-title">Whole market from public data</span>
-              <span class="node-sub">Mapped once, refreshed every month</span>
-            </div>
-            <svg class="flow-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
-            <div class="node node-key">
-              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>
-              <span class="node-title">Weekly "why now" signals</span>
-              <span class="node-sub">Moments that give a buyer a reason to listen</span>
-              <span class="node-chips">
-                <span>Failed inspections</span><span>Fleet growth</span><span>New leader</span><span>Aging fleet</span>
-              </span>
-            </div>
-            <svg class="flow-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
-            <div class="node">
-              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2"/><circle cx="18" cy="5" r="2"/><circle cx="12" cy="19" r="2"/><path d="M6 7v2a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V7M12 12v5"/></svg>
-              <span class="node-title">Weekly routing</span>
-              <span class="node-sub">Accounts with a live signal go to the sellers</span>
-            </div>
-            <svg class="flow-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
-            <div class="flow-split">
-              <div class="node">
-                <svg class="icon icon-accent" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg>
-                <span class="node-title">Signal-first message</span>
-                <span class="node-sub">Opens on what changed, asks a question</span>
-              </div>
-              <div class="node">
-                <svg class="icon icon-accent" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 20V11M12 20V5M18 20v-6"/></svg>
-                <span class="node-title">Timing, measured</span>
-                <span class="node-sub">Signal accounts against a no-signal control group</span>
               </div>
             </div>
           </div>
